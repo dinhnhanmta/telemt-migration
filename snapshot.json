@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "created_utc": "2026-11-30T20:21:20.395060+00:00",
+  "created_utc": "2026-11-30T20:23:24.777848+00:00",
   "fixed_fingerprint": "392fedd3679e9894b4484af78587ce438ba2f2aed1c7918f50ccf7adc9697bc0",
-  "state_fingerprint": "b0d66283e9564750fe21fa1d6fa5d61069246a04728531809122540007a83c5e",
-  "critical_fingerprint": "03bcf96f3f278975cde41b6deef17fe08da5536356ef103b6a813d656466feba",
+  "state_fingerprint": "bf2f40bc7a4344417ccd96eda905254529e63f7ac3ecfb96bb52361101b03ae7",
+  "critical_fingerprint": "0cf965b802b65cc39bf2d2c5565b6ba69fdc2444c39c9e02b2c643bdb3057f70",
   "critical_fingerprint_version": 3,
   "platform": "ubuntu24.04-amd64",
   "fixed": {
@@ -11,7 +11,7 @@
     "sha256": "9e99dc70e6b2b2413ee51be1bd1863739470eebb6ebcaadeb097f3a6d0e148c3"
   },
   "state": {
-    "path": "state-b0d66283e9564750fe21fa1d6fa5d61069246a04728531809122540007a83c5e.enc",
-    "sha256": "75f155cf1bb0f3464f48143b4daa0c6e2a28756779cbb06cd8bd38132ad94e44"
+    "path": "state-bf2f40bc7a4344417ccd96eda905254529e63f7ac3ecfb96bb52361101b03ae7.enc",
+    "sha256": "cf1924413ed333a41dff69cd094d5234aa7a8ee38f26dc4639058e7b749e0f1c"
   }
 }
